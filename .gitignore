@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+config/settings.yaml
+workspace/
+logs/
+memory/storage/
+task_queue/storage/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/

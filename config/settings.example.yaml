@@ -1,0 +1,36 @@
+# ===================================
+# MyAgentFramework Configuration
+# ===================================
+# Copy this file to config/settings.yaml and set your API key:
+#   cp config/settings.example.yaml config/settings.yaml
+
+llm:
+  provider: "anthropic"               # "anthropic" or "openai"
+  api_key: "YOUR_API_KEY_HERE"        # Your API key
+  model: "claude-sonnet-4-20250514"       # Model to use
+
+workspace:
+  base_dir: "./workspace"
+  reports_dir: "./workspace/reports"
+  data_dir: "./workspace/data"
+
+agents:
+  researcher:
+    enabled: true
+    description: "Web search and information gathering"
+    max_search_results: 10
+  writer:
+    enabled: true
+    description: "Document writing"
+    default_language: "en"
+  reviewer:
+    enabled: true
+    description: "Document review and quality control"
+
+task_queue:
+  max_concurrent_tasks: 3
+  check_interval_seconds: 5
+
+logging:
+  level: "INFO"
+  file: "./logs/agent.log"
